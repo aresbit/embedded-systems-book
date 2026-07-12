@@ -1,0 +1,7 @@
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+title: 嵌入式系统与安全关键软件工程全书
+description: CMU 18-348/548/642/649 — 嵌入式系统、内存层次、软件工程、分布式系统、安全关键系统 (Philip Koopman)
+theme: jekyll-theme-cayman
